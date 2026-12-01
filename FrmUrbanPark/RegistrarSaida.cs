@@ -1,4 +1,6 @@
-﻿using System;
+﻿using backUrbanPark.Model.DTO;
+using backUrbanPark.Repository;
+using System;
 using System.Collections.Generic;
 using System.ComponentModel;
 using System.Data;
@@ -12,13 +14,35 @@ namespace FrmUrbanPark
 {
     public partial class frmRegistrarSaida : Form
     {
+        private string _numVaga;
+        private int _idVaga;
+
         public frmRegistrarSaida()
         {
             InitializeComponent();
         }
 
-        
+        public frmRegistrarSaida(string numVaga, int idVaga) : this()
+        {
+            _numVaga = numVaga;
+            _idVaga = idVaga;
+        }
 
-        
+        private void frmRegistrarSaida_Load(object sender, EventArgs e)
+        {
+            DadosSaidaVeiculo? dadosSaida = SaidaVeiculoRepository.BuscarMovimentacaoAbertaPorIdVaga(_idVaga);
+
+        if(dadosSaida == null)
+            {
+                MessageBox.Show("Movimentação não encontrada", "Atenção", MessageBoxButtons.OK, MessageBoxIcon.Exclamation);
+                return;
+            }
+            mskPlacaveiculo.Text = dadosSaida.Placa;
+            txtNomeCliente.Text = mskPlacaveiculo.Text;
+            txtCorModelo.Text = $"{dadosSaida.Cor}/{dadosSaida.Modelo}";
+            txtNumeroVaga.Text = dadosSaida.NumeroVaga.ToString();
+            txtDtHoraEntrada.Text = dadosSaida.DataHoraEntrada.ToString();
+
+        }
     }
 }

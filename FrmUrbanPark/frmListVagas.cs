@@ -7,6 +7,7 @@ using System.ComponentModel;
 using System.Data;
 using System.Drawing;
 using System.Linq;
+using System.Reflection.Metadata.Ecma335;
 using System.Text;
 using System.Threading.Tasks;
 using System.Windows.Forms;
@@ -57,12 +58,33 @@ namespace FrmUrbanPark
                 frmRegistrarEntrada frmRegistrarEntrada = new frmRegistrarEntrada(cardSelecionado.NumeroVaga,
                     cardSelecionado.IdVaga);
                 frmRegistrarEntrada.ShowDialog();
+
+
+                if (frmRegistrarEntrada.ShowDialog() == DialogResult.OK)
+                {
+                    carregarDadosEMontarVisualizacao();
+
+                }
+                else
+                {
+                    frmRegistrarSaida frmSaida = new frmRegistrarSaida(
+                        cardSelecionado.NumeroVaga,
+                        cardSelecionado.IdVaga
+                     );
+
+                    frmSaida.ShowDialog();
+                }
+
+
+
+
+
             }
-            else
-            {
-                frmRegistrarSaida frmRegistrarSaida = new frmRegistrarSaida();
-            }
+            
+            
 
         }
+
+        
     }
 }

@@ -37,13 +37,14 @@
             label14 = new Label();
             label13 = new Label();
             grpBuscarVeiculo = new GroupBox();
+            mskPlacaveiculo = new MaskedTextBox();
             btnBuscarPorPlaca = new Button();
             lblPlacaVeiculo = new Label();
             grpDadosVeiculo = new GroupBox();
-            lblNumeroVaga = new TextBox();
+            txtNumeroVaga = new TextBox();
             txtCorModelo = new TextBox();
             textBox3 = new TextBox();
-            lblNomeCliente = new TextBox();
+            txtNomeCliente = new TextBox();
             lblVaga = new Label();
             lblCorModelo = new Label();
             lblPlaca = new Label();
@@ -56,7 +57,7 @@
             lblInfoTempoPermanencia = new TextBox();
             dtInfoHrSaida = new DateTimePicker();
             dtInfoDtSaida = new DateTimePicker();
-            lblDtHoraEntrada = new DateTimePicker();
+            txtDtHoraEntrada = new DateTimePicker();
             lblTarifaVigente = new Label();
             lblTempoPermanencia = new Label();
             grpCalculo = new Label();
@@ -66,7 +67,6 @@
             lblDataHoraEntrada = new Label();
             btnRegistrarSaida = new Button();
             btnCancelar = new Button();
-            mskPlacaveiculo = new MaskedTextBox();
             pnlCabecalho.SuspendLayout();
             ((System.ComponentModel.ISupportInitialize)picLogo).BeginInit();
             grpBuscarVeiculo.SuspendLayout();
@@ -168,6 +168,13 @@
             grpBuscarVeiculo.TabStop = false;
             grpBuscarVeiculo.Text = "Buscar Veiculo";
             // 
+            // mskPlacaveiculo
+            // 
+            mskPlacaveiculo.Location = new Point(144, 28);
+            mskPlacaveiculo.Name = "mskPlacaveiculo";
+            mskPlacaveiculo.Size = new Size(100, 26);
+            mskPlacaveiculo.TabIndex = 5;
+            // 
             // btnBuscarPorPlaca
             // 
             btnBuscarPorPlaca.BackColor = Color.SteelBlue;
@@ -194,10 +201,10 @@
             // 
             // grpDadosVeiculo
             // 
-            grpDadosVeiculo.Controls.Add(lblNumeroVaga);
+            grpDadosVeiculo.Controls.Add(txtNumeroVaga);
             grpDadosVeiculo.Controls.Add(txtCorModelo);
             grpDadosVeiculo.Controls.Add(textBox3);
-            grpDadosVeiculo.Controls.Add(lblNomeCliente);
+            grpDadosVeiculo.Controls.Add(txtNomeCliente);
             grpDadosVeiculo.Controls.Add(lblVaga);
             grpDadosVeiculo.Controls.Add(lblCorModelo);
             grpDadosVeiculo.Controls.Add(lblPlaca);
@@ -211,13 +218,13 @@
             grpDadosVeiculo.TabStop = false;
             grpDadosVeiculo.Text = "Dados do Veiculo";
             // 
-            // lblNumeroVaga
+            // txtNumeroVaga
             // 
-            lblNumeroVaga.Font = new Font("Consolas", 11.25F, FontStyle.Bold);
-            lblNumeroVaga.Location = new Point(129, 173);
-            lblNumeroVaga.Name = "lblNumeroVaga";
-            lblNumeroVaga.Size = new Size(93, 25);
-            lblNumeroVaga.TabIndex = 1;
+            txtNumeroVaga.Font = new Font("Consolas", 11.25F, FontStyle.Bold);
+            txtNumeroVaga.Location = new Point(129, 173);
+            txtNumeroVaga.Name = "txtNumeroVaga";
+            txtNumeroVaga.Size = new Size(93, 25);
+            txtNumeroVaga.TabIndex = 1;
             // 
             // txtCorModelo
             // 
@@ -235,13 +242,13 @@
             textBox3.Size = new Size(180, 25);
             textBox3.TabIndex = 1;
             // 
-            // lblNomeCliente
+            // txtNomeCliente
             // 
-            lblNomeCliente.Font = new Font("Consolas", 11.25F, FontStyle.Bold);
-            lblNomeCliente.Location = new Point(129, 47);
-            lblNomeCliente.Name = "lblNomeCliente";
-            lblNomeCliente.Size = new Size(180, 25);
-            lblNomeCliente.TabIndex = 1;
+            txtNomeCliente.Font = new Font("Consolas", 11.25F, FontStyle.Bold);
+            txtNomeCliente.Location = new Point(129, 47);
+            txtNomeCliente.Name = "txtNomeCliente";
+            txtNomeCliente.Size = new Size(180, 25);
+            txtNomeCliente.TabIndex = 1;
             // 
             // lblVaga
             // 
@@ -294,7 +301,7 @@
             grpMovimentacao.Controls.Add(lblInfoTempoPermanencia);
             grpMovimentacao.Controls.Add(dtInfoHrSaida);
             grpMovimentacao.Controls.Add(dtInfoDtSaida);
-            grpMovimentacao.Controls.Add(lblDtHoraEntrada);
+            grpMovimentacao.Controls.Add(txtDtHoraEntrada);
             grpMovimentacao.Controls.Add(lblTarifaVigente);
             grpMovimentacao.Controls.Add(lblTempoPermanencia);
             grpMovimentacao.Controls.Add(grpCalculo);
@@ -372,15 +379,15 @@
             dtInfoDtSaida.Size = new Size(129, 23);
             dtInfoDtSaida.TabIndex = 1;
             // 
-            // lblDtHoraEntrada
+            // txtDtHoraEntrada
             // 
-            lblDtHoraEntrada.CustomFormat = "00/00/0000 HH:mm";
-            lblDtHoraEntrada.Font = new Font("Consolas", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
-            lblDtHoraEntrada.Format = DateTimePickerFormat.Custom;
-            lblDtHoraEntrada.Location = new Point(199, 24);
-            lblDtHoraEntrada.Name = "lblDtHoraEntrada";
-            lblDtHoraEntrada.Size = new Size(200, 23);
-            lblDtHoraEntrada.TabIndex = 1;
+            txtDtHoraEntrada.CustomFormat = "00/00/0000 HH:mm";
+            txtDtHoraEntrada.Font = new Font("Consolas", 9.75F, FontStyle.Bold, GraphicsUnit.Point, 0);
+            txtDtHoraEntrada.Format = DateTimePickerFormat.Custom;
+            txtDtHoraEntrada.Location = new Point(199, 24);
+            txtDtHoraEntrada.Name = "txtDtHoraEntrada";
+            txtDtHoraEntrada.Size = new Size(200, 23);
+            txtDtHoraEntrada.TabIndex = 1;
             // 
             // lblTarifaVigente
             // 
@@ -481,13 +488,6 @@
             btnCancelar.TextImageRelation = TextImageRelation.ImageBeforeText;
             btnCancelar.UseVisualStyleBackColor = true;
             // 
-            // mskPlacaveiculo
-            // 
-            mskPlacaveiculo.Location = new Point(144, 28);
-            mskPlacaveiculo.Name = "mskPlacaveiculo";
-            mskPlacaveiculo.Size = new Size(100, 26);
-            mskPlacaveiculo.TabIndex = 5;
-            // 
             // frmRegistrarSaida
             // 
             AutoScaleDimensions = new SizeF(7F, 14F);
@@ -502,6 +502,7 @@
             Font = new Font("Consolas", 9F, FontStyle.Bold, GraphicsUnit.Point, 0);
             Name = "frmRegistrarSaida";
             Text = "Urbanpark - Registrar Saida";
+            Load += frmRegistrarSaida_Load;
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();
@@ -522,17 +523,17 @@
         private GroupBox grpBuscarVeiculo;
         private Label lblPlacaVeiculo;
         private GroupBox grpDadosVeiculo;
-        private TextBox lblNumeroVaga;
+        private TextBox txtNumeroVaga;
         private TextBox txtCorModelo;
         private TextBox textBox3;
-        private TextBox lblNomeCliente;
+        private TextBox txtNomeCliente;
         private Label lblVaga;
         private Label lblCorModelo;
         private Label lblPlaca;
         private Label lblCliente;
         private GroupBox grpMovimentacao;
         private DateTimePicker dtInfoDtSaida;
-        private DateTimePicker lblDtHoraEntrada;
+        private DateTimePicker txtDtHoraEntrada;
         private Label lblTarifaVigente;
         private Label lblTempoPermanencia;
         private Label grpCalculo;

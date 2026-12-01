@@ -1,6 +1,6 @@
 ﻿namespace FrmUrbanPark
 {
-    partial class frmRegistrarEntrada
+    partial class frmRegistrarEntrada : Form
     {
         /// <summary>
         /// Required designer variable.
@@ -161,7 +161,7 @@
             lblPlacaVeiculo.ForeColor = Color.Black;
             lblPlacaVeiculo.Location = new Point(81, 27);
             lblPlacaVeiculo.Name = "lblPlacaVeiculo";
-            lblPlacaVeiculo.Size = new Size(103, 13);
+            lblPlacaVeiculo.Size = new Size(93, 15);
             lblPlacaVeiculo.TabIndex = 2;
             lblPlacaVeiculo.Text = "Placa do Veiculo";
             // 
@@ -357,18 +357,9 @@
             // 
             // frmRegistrarEntrada
             // 
-            AutoScaleDimensions = new SizeF(7F, 13F);
-            AutoScaleMode = AutoScaleMode.Font;
-            ClientSize = new Size(800, 390);
-            Controls.Add(panel2);
-            Controls.Add(grpMovimentacao);
-            Controls.Add(grpDadosVeiculo);
-            Controls.Add(grpBuscarVeiculo);
-            Controls.Add(pnlCabecalho);
-            Font = new Font("Microsoft Sans Serif", 8.25F, FontStyle.Bold);
+            ClientSize = new Size(445, 261);
             Name = "frmRegistrarEntrada";
-            Text = "UrbanPark - Registrar Entrada";
-            Load += frmRegistrarEntrada_Load;
+            Load += frmRegistrarEntrada_Load_1;
             pnlCabecalho.ResumeLayout(false);
             pnlCabecalho.PerformLayout();
             ((System.ComponentModel.ISupportInitialize)picLogo).EndInit();
@@ -380,6 +371,10 @@
             grpMovimentacao.PerformLayout();
             panel2.ResumeLayout(false);
             ResumeLayout(false);
+            // 
+            // frmRegistrarEntrada
+            // 
+
         }
 
         #endregion
