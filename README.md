@@ -8,7 +8,7 @@ Sistema para controlar a operação de um estacionamento: registra quando um ve�
 
 - `BackUrbanPark` — backend: `Model` (Vaga e os DTOs DadosEntradaVeiculo, DadosSaidaVeiculo e Movimentacao), `Repository` (Banco, EntradaRepository, SaidaVeiculoRepository, VagaRepository e MovimentacaoRepository) e `Utils`
 - `FrmUrbanPark` — telas em Windows Forms: Form1, RegistrarEntrada e RegistrarSaida
-- `UrbanPark.sln` — solução do projeto
+- `UrbanParkGerenciamento.sln` — solução do projeto
 
 ## Tecnologias utilizadas
 
@@ -28,4 +28,4 @@ Sistema para controlar a operação de um estacionamento: registra quando um ve�
 1. Instale o .NET SDK (com suporte a Windows Forms) e um servidor MySQL/MariaDB.
 2. Crie o banco de dados `urbanpark` e as tabelas do projeto.
 3. Ajuste os dados da conexão em `BackUrbanPark/Repository/Banco.cs`.
-4. Abra `UrbanPark.sln` no Visual Studio e execute o projeto `FrmUrbanPark`.
+4. Abra `UrbanParkGerenciamento.sln` no Visual Studio e execute o projeto `FrmUrbanPark`.
