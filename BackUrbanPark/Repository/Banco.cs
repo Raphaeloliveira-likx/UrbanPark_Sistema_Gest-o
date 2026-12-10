@@ -11,8 +11,7 @@ namespace BackUrbanPark.Repository
     public static class Banco
     {
         // String de conexão com os dados do servidor MySQL/MariaDB
-        private static readonly string stringDeConexao = "Server=10.91.45.55;Port=3306;Database=urbanpark;Uid=Likx;Pwd=123456;SslMode=None;Connection Timeout=15;";
-
+        private static readonly string stringDeConexao = Environment.GetEnvironmentVariable("DB_CONNECTION_STRING") ?? throw new InvalidOperationException("Defina a variável de ambiente DB_CONNECTION_STRING com a conexão do MySQL/MariaDB.");
         /// <summary>
         /// Testa a conexão com o banco de dados e exibe a versão atual.
         /// </summary>
