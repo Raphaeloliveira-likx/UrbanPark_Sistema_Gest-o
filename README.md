@@ -27,5 +27,5 @@ Sistema para controlar a operação de um estacionamento: registra quando um ve�
 
 1. Instale o .NET SDK (com suporte a Windows Forms) e um servidor MySQL/MariaDB.
 2. Crie o banco de dados `urbanpark` e as tabelas do projeto.
-3. Ajuste os dados da conexão em `BackUrbanPark/Repository/Banco.cs`.
+3. Defina a variável de ambiente DB_CONNECTION_STRING com a conexão do MySQL/MariaDB antes de executar o projeto.
 4. Abra `UrbanParkGerenciamento.sln` no Visual Studio e execute o projeto `FrmUrbanPark`.
